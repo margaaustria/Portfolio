@@ -105,8 +105,12 @@ function App() {
   };
 
   const softSkills = [
-    { skill: 'Team Collaboration', icon: '🤝' },
-    { skill: 'Adaptability and Willingness to Learn', icon: '🌱' }
+    { skill: 'Team Collaboration'},
+    { skill: 'Adaptability and Willingness to Learn'},
+    { skill: 'Requirements Gathering and Analysis' },
+    { skill: 'Critical Thinking and Problem-Solving' },
+    { skill: 'Communication'},
+  
   ];
 
   const socialLinks = [
@@ -232,8 +236,7 @@ function App() {
                 <h2 className="card-title">About Me</h2>
                 <p className="card-text">
                   Hey there! My name is Margarette Calumpiano, but most people call me <span className="highlight">Marga</span>. 
-                  I'm from Mangatarem, Pangasinan and currently pursuing a Bachelor of Science in Information Systems. 
-                  I'm now in my third year, and I'm really enjoying the journey!
+                  A 4th-year Information Systems student at La Verdad Christian College with basic knowledge of computer hardware, troubleshooting, and basic front-end development. Has experience working on academic IT projects and documenting system requirements, analyzing business processes. Continuously developing attention to detail, problem-solving, and analytical skills while remaining open to learning new concepts and technologies.  Eager to apply acquired knowledge and gain practical experience in a professional environment.
                 </p>
               </div>
 
@@ -243,7 +246,7 @@ function App() {
                 <p className="card-text">
                   I graduated from <span className="highlight">Mangatarem National High School</span> in Mangatarem, Pangasinan, 
                   where I took the ICT strand. Our lessons mainly focused on hardware and networking rather than coding, which helped me 
-                  understand the technical side of computers and systems.
+                  understand the technical side of computers and systems. Now, I am 4th year student from <span className="highlight">La Verdad Christian College</span> in Apalit, Pampanga, where I am pursuing a degree in Information Systems. My coursework has provided me with a foundation in programming, database management, and software development. Though Its not my forte because I am Business analyst on our past projects in system development and currently a SQA in our capstone Project. 
                 </p>
               </div>
 
