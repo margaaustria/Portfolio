@@ -23,6 +23,23 @@ function App() {
 
   const projects = [
     {
+      title: 'BES Click-n-Chick: Online Ordering System for BES House of Chicken – Apalit, Pampanga',
+      description: 'BES Click-n-Chick is a web-based ordering system developed for BES House of Chicken, a local chicken restaurant in Apalit, Pampanga. It aims to make the ordering process more convenient and efficient by allowing customers to browse available products, place orders, schedule pickups or deliveries, and track their order status online. The system also provides an administrative dashboard to help manage orders, products, and store operations.',
+      tech: ['Figma, Google Sheets (Documentation)'],
+      takeaway: 'Through developing BES Click-n-Chick, I learned how important it is to understand users needs and translate them into functional system requirements. As part of the team, I gained experience in analyzing requirements, creating user stories, developing test scenarios and test cases, and checking whether system features work as expected. I also learned the importance of attention to detail, teamwork, communication, and continuous improvement. This experience helped me understand the role of Business Analysis and Software Quality Assurance in developing a system that is useful, reliable, and user-friendly.',
+      challenge: 'The main challenge was the sudden changes in the project scope and requirements.',
+      link: 'https://www.figma.com/proto/XIOYe87auFqKgE0feZt7xu/Capstone_BES?node-id=10-310&t=wI92VQuIRUP1BIBX-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A310',
+      link: 'https://docs.google.com/spreadsheets/d/1jq9Q66aaHbXHMHPDRFKjF3TvDoxdKpcwhiq81MbM2yY/edit?usp=sharing',
+    },
+    {
+      title: 'OpenDoor: Android-Based Appointment Scheduling System for PSAS Consultations at La Verdad Christian College, Inc. - Apalit, Pampanga',
+      description: 'A mobile food ordering prototype that allows users to browse menus, filter food categories, and order meals conveniently. It focuses on simplicity and visual appeal for an intuitive user experience.',
+      tech: ['Figma, Google Sheets (Documentation)'],
+      takeaway: 'Through this project I learned to Gathered and analyzed project requirements based on stakeholder needs. Created and documented user stories to define system features and functionalities. Developed process flow diagrams and other system diagrams to illustrate workflows and business processes. Translated business requirements into clear system specifications to guide the development team. Collaborated with team members to ensure system features aligned with the identified requirements.',
+      challenge: 'One of my biggest challenges was creating test documentation, particularly writing clear and accurate test scenarios, test cases, expected results, and test steps. It was challenging to understand each feature and determine how to test it properly.',
+      link: 'https://docs.google.com/document/d/14GwT5eYrbQO43KKuyjQjDFaSIT5rJqt6VbqWe7ER8SA/edit?usp=sharing',
+    },
+    {
       title: 'Ibong Adarna Quiz System',
       description: 'An interactive educational application designed to make learning more engaging for students through interactive quizzes and lessons.',
       tech: ['Laravel', 'React', 'Inertia', 'HTML', 'CSS', 'JavaScript'],
@@ -230,16 +247,6 @@ function App() {
                   using Laravel, React, and Inertia. With the help of my classmates, I started to develop an interest in 
                   <span className="highlight"> front-end development</span>. I'm not that knowledgeable yet, but I'm eager 
                   to learn more about designing clean, user-friendly interfaces that make applications easier and more enjoyable to use.
-                </p>
-              </div>
-
-              <div className="card card-rose">
-                <div className="card-emoji">💖</div>
-                <h2 className="card-title">Hobbies & Interests</h2>
-                <p className="card-text">
-                  Outside of school, I enjoy being just a normal sister for my younger sisters. I love watching anime (especially 
-                  <span className="highlight-orange"> Haikyū!!</span> 🏐), and I'm a big fan of reading manga, Wattpad, 
-                  and any random stories I come across.
                 </p>
               </div>
             </div>

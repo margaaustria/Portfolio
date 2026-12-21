@@ -8,10 +8,16 @@ Creating this portfolio allowed me to bring together everything I've learned and
 Here's what you'll find as you explore:
 
 ### About Me
-Learn a bit about who I am, my background, and what I'm passionate about.
+I am a 4th year Bachelor of Science in Information Systems student at La Verdad Christian College with an interest in Business Analysis and Software Quality Assurance. I enjoy understanding how systems work, identifying user needs, and finding ways to improve processes.
+
+Through academic projects, I have gained experience in gathering requirements, creating user stories and process diagrams, and preparing test documentation. I am still developing my technical skills, particularly in software testing and system analysis, but I am willing to learn, open to feedback, and eager to gain practical experience.
+
+I believe that attention to detail, problem-solving, teamwork, and continuous learning are important in creating systems that meet users' needs.
 
 ### Projects
 Check out the projects I've built:
+- BES Click-n-Chick: Online Ordering System for BES House of Chicken – Apalit
+- OpenDoor: Android-Based Appointment Scheduling System for PSAS Consultations at La Verdad Christian College, Inc. - Apalit, Pampanga
 - Ibong Adarna Quiz System
 - DreamLog Website
 - Etc...
@@ -38,39 +44,4 @@ Want to get in touch? This section has links to my social profiles like Facebook
 * Animated background with interactive effects
 * Easy navigation between sections
 * Clean, modern design with smooth transitions
-  
-________________________________________________________________
-### Setup Instructions
-To run this project locally, follow the steps below:
 
-### Prerequisites
-Ensure you have Node.js and npm (or yarn) installed on your computer.
-
-
-### Installation
-Clone this repository to your local machine:
-
- * git clone https://github.com/your-username/personal-portfolio.git
-
-### Navigate to the project directory:
-* cd personal-portfolio
-* Install dependencies:
-* npm install
-Start the development server:
-* npm run dev
-* Open your browser and visit http://localhost:port (usually 5173 is the default port) to view the site locally.
-
-### Deployment
-To deploy your portfolio to GitHub Pages:
-* Build the project for production:
-* npm run build
-* Push the build folder to your GitHub Pages branch (usually gh-pages):
-* npm run deploy
-* If using GitHub Pages, follow the official guide for deployment.
-
-
-### Live Demo
-You can access the live version of your portfolio once it's deployed:
-
-* GitHub Pages URL: https://margaaustria.github.io/personal-portfolio/
-* Demo Recording: https://drive.google.com/drive/folders/1OYroTUsHNiaP9kw1wYACZj3cg591DYHH?usp=sharing
