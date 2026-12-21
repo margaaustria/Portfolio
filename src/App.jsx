@@ -28,8 +28,16 @@ function App() {
       tech: ['Figma, Google Sheets (Documentation)'],
       takeaway: 'Through developing BES Click-n-Chick, I learned how important it is to understand users needs and translate them into functional system requirements. As part of the team, I gained experience in analyzing requirements, creating user stories, developing test scenarios and test cases, and checking whether system features work as expected. I also learned the importance of attention to detail, teamwork, communication, and continuous improvement. This experience helped me understand the role of Business Analysis and Software Quality Assurance in developing a system that is useful, reliable, and user-friendly.',
       challenge: 'The main challenge was the sudden changes in the project scope and requirements.',
-      link: 'https://www.figma.com/proto/XIOYe87auFqKgE0feZt7xu/Capstone_BES?node-id=10-310&t=wI92VQuIRUP1BIBX-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A310',
-      link: 'https://docs.google.com/spreadsheets/d/1jq9Q66aaHbXHMHPDRFKjF3TvDoxdKpcwhiq81MbM2yY/edit?usp=sharing',
+      links: [
+        {
+          label: 'View Prototype',
+          url: 'https://www.figma.com/proto/XIOYe87auFqKgE0feZt7xu/Capstone_BES?node-id=10-310&t=wI92VQuIRUP1BIBX-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=10%3A310',
+        },
+        {
+          label: 'View Documentation',
+          url: 'https://docs.google.com/spreadsheets/d/1jq9Q66aaHbXHMHPDRFKjF3TvDoxdKpcwhiq81MbM2yY/edit?usp=sharing',
+        },
+      ],
     },
     {
       title: 'OpenDoor: Android-Based Appointment Scheduling System for PSAS Consultations at La Verdad Christian College, Inc. - Apalit, Pampanga',
@@ -203,11 +211,11 @@ function App() {
           <div className="hero-line"></div>
           <div className="hero-badges">
             <span className="badge badge-purple"> BS Information Systems</span>
-            <span className="badge badge-pink"> Third Year Student</span>
+            <span className="badge badge-pink"> 4th Year Student</span>
             <span className="badge badge-blue"> Mangatarem, Pangasinan</span>
           </div>
           <p className="hero-subtitle">
-            Passionate about creating beautiful and functional web experiences ✨
+            Passionate about creating beautiful and functional web experiences.
           </p>
         </div>
       </div>
@@ -304,17 +312,21 @@ function App() {
                   </div>
                 </div>
 
-                {project.link && (
+                {(project.links || (project.link && [{ label: 'Visit Project', url: project.link }])) && (
                   <div className="project-link-section">
-                    <a 
-                      href={`${project.link}`} 
-                      target="_blank" 
-                      rel="noopener noreferrer"
-                      className="project-link-btn"
-                    >
-                      <span>Visit Project</span>
-                      <span>→</span>
-                    </a>
+                    {(project.links || [{ label: 'Visit Project', url: project.link }]).map((link) => (
+                      <a
+                        key={link.url}
+                        href={link.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="project-link-btn"
+                        style={{ marginRight: '12px' }}
+                      >
+                        <span>{link.label}</span>
+                        <span>→</span>
+                      </a>
+                    ))}
                   </div>
                 )}
               </div>
